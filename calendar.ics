@@ -8,42 +8,16 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:nhl-401892907@sports.houissa.com
-DTSTAMP:20261212T000000Z
-DTSTART:20261212T000000Z
-DTEND:20261212T023000Z
-SEQUENCE:0
-SUMMARY:[NHL] New York Islanders @ Carolina Hurricanes (40/100)
-DESCRIPTION:New York Islanders (14-11-6) at Carolina Hurricanes (23-4-3)\nO
- dds: CAR -380\, O/U 6.5\nBroadcast: CARNHL\, ESPN+\, MSGSN\n\nInterest sco
- re 40/100\n- Team quality 33/35 (avg strength 0.68)\n- Competitiveness 7/2
- 0 (est. from records\; odds not posted yet)
-LOCATION:Lenovo Center
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-401909456@sports.houissa.com
-DTSTAMP:20261212T010000Z
-DTSTART:20261212T010000Z
-DTEND:20261212T033000Z
-SEQUENCE:0
-SUMMARY:[NBA] San Antonio Spurs @ Boston Celtics (69/100 - Toss-up)
-DESCRIPTION:San Antonio Spurs (20-5) at Boston Celtics (16-8)\nOdds: SA -1.
- 5\, O/U 211.5\nBroadcast: Prime Video\n\nInterest score 69/100 (Toss-up)\n
- - Team quality 35/35 (avg strength 0.73)\n- Competitiveness 34/35 (spread 
- 1.5)
-LOCATION:Hinkle Fieldhouse
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-401892909@sports.houissa.com
 DTSTAMP:20261212T180000Z
 DTSTART:20261212T180000Z
 DTEND:20261212T203000Z
 SEQUENCE:0
 SUMMARY:[NHL] New Jersey Devils @ Boston Bruins (47/100)
-DESCRIPTION:New Jersey Devils (24-8-0) at Boston Bruins (18-11-1)\nOdds: no
- t posted yet\nBroadcast: MSGSN\, NESN\, NHL Net\n\nInterest score 47/100\n
- - Team quality 34/35 (avg strength 0.68)\n- Competitiveness 13/20 (est. fr
- om records\; odds not posted yet)
+DESCRIPTION:New Jersey Devils (24-8-0) at Boston Bruins (18-11-1)\nOdds: NJ
+  -155\, O/U 6.5\nBroadcast: MSGSN\, NESN\, NHL Net\n\nInterest score 47/10
+ 0\n- Team quality 34/35 (avg strength 0.68)\n- Competitiveness 13/20 (est.
+  from records\; odds not posted yet)
 LOCATION:TD Garden
 END:VEVENT
 BEGIN:VEVENT
@@ -67,7 +41,7 @@ DTEND:20261213T203000Z
 SEQUENCE:0
 SUMMARY:[NHL] Boston Bruins @ Carolina Hurricanes (60/100 - Tracked vs Trac
  ked)
-DESCRIPTION:Boston Bruins (18-11-1) at Carolina Hurricanes (23-4-3)\nOdds: 
+DESCRIPTION:Boston Bruins (18-11-1) at Carolina Hurricanes (24-4-3)\nOdds: 
  not posted yet\nBroadcast: CARNHL\, NESN\, NHL Net\n\nInterest score 60/10
  0 (Tracked vs Tracked)\n- Team quality 35/35 (avg strength 0.72)\n- Compet
  itiveness 10/20 (est. from records\; odds not posted yet)\n- +15 tracked v
@@ -145,10 +119,10 @@ DTSTAMP:20261216T000000Z
 DTSTART:20261216T000000Z
 DTEND:20261216T023000Z
 SEQUENCE:0
-SUMMARY:[NHL] Carolina Hurricanes @ Columbus Blue Jackets (36/100)
-DESCRIPTION:Carolina Hurricanes (23-4-3) at Columbus Blue Jackets (14-14-1)
+SUMMARY:[NHL] Carolina Hurricanes @ Columbus Blue Jackets (35/100)
+DESCRIPTION:Carolina Hurricanes (24-4-3) at Columbus Blue Jackets (14-14-1)
  \nOdds: not posted yet\nBroadcast: CARNHL\, CBJNHL\, ESPN+\n\nInterest sco
- re 36/100\n- Team quality 31/35 (avg strength 0.66)\n- Competitiveness 4/2
+ re 35/100\n- Team quality 32/35 (avg strength 0.66)\n- Competitiveness 4/2
  0 (est. from records\; odds not posted yet)
 LOCATION:Nationwide Arena
 END:VEVENT
@@ -171,11 +145,11 @@ DTSTAMP:20261217T000000Z
 DTSTART:20261217T000000Z
 DTEND:20261217T023000Z
 SEQUENCE:0
-SUMMARY:[NBA] Phoenix Suns @ Detroit Pistons (32/100)
-DESCRIPTION:Phoenix Suns (10-12) at Detroit Pistons (15-8)\nOdds: not poste
- d yet\nBroadcast: Arizona's Family 3TV\, Suns Live\n\nInterest score 32/10
- 0\n- Team quality 22/35 (avg strength 0.55)\n- Competitiveness 10/20 (est.
-  from records\; odds not posted yet)
+SUMMARY:[NBA] Phoenix Suns @ Detroit Pistons (30/100)
+DESCRIPTION:Phoenix Suns (10-13) at Detroit Pistons (15-8)\nOdds: not poste
+ d yet\nBroadcast: Arizona's Family 3TV\, Suns Live\n\nInterest score 30/10
+ 0\n- Team quality 21/35 (avg strength 0.54)\n- Competitiveness 9/20 (est. 
+ from records\; odds not posted yet)
 LOCATION:Little Caesars Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -184,11 +158,11 @@ DTSTAMP:20261218T000000Z
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
 SEQUENCE:0
-SUMMARY:[NHL] St. Louis Blues @ Boston Bruins (46/100)
-DESCRIPTION:St. Louis Blues (17-11-3) at Boston Bruins (18-11-1)\nOdds: not
+SUMMARY:[NHL] St. Louis Blues @ Boston Bruins (44/100)
+DESCRIPTION:St. Louis Blues (17-12-3) at Boston Bruins (18-11-1)\nOdds: not
   posted yet\nBroadcast: ABC32\, BN+\, Blues App\, ESPN+\, NESN\n\nInterest
-  score 46/100\n- Team quality 27/35 (avg strength 0.61)\n- Competitiveness
-  19/20 (est. from records\; odds not posted yet)
+  score 44/100\n- Team quality 26/35 (avg strength 0.60)\n- Competitiveness
+  18/20 (est. from records\; odds not posted yet)
 LOCATION:TD Garden
 END:VEVENT
 BEGIN:VEVENT
@@ -197,10 +171,10 @@ DTSTAMP:20261218T020000Z
 DTSTART:20261218T020000Z
 DTEND:20261218T043000Z
 SEQUENCE:0
-SUMMARY:[NHL] Carolina Hurricanes @ Utah Mammoth (40/100)
-DESCRIPTION:Carolina Hurricanes (23-4-3) at Utah Mammoth (16-13-3)\nOdds: n
+SUMMARY:[NHL] Carolina Hurricanes @ Utah Mammoth (41/100)
+DESCRIPTION:Carolina Hurricanes (24-4-3) at Utah Mammoth (17-13-3)\nOdds: n
  ot posted yet\nBroadcast: CARNHL\, ESPN+\, Mammoth+\, Utah 16\n\nInterest 
- score 40/100\n- Team quality 33/35 (avg strength 0.68)\n- Competitiveness 
+ score 41/100\n- Team quality 34/35 (avg strength 0.69)\n- Competitiveness 
  7/20 (est. from records\; odds not posted yet)
 LOCATION:Delta Center
 END:VEVENT
@@ -210,10 +184,10 @@ DTSTAMP:20261219T003000Z
 DTSTART:20261219T003000Z
 DTEND:20261219T030000Z
 SEQUENCE:0
-SUMMARY:[NBA] Utah Jazz @ Boston Celtics (14/100)
-DESCRIPTION:Utah Jazz (6-18) at Boston Celtics (16-8)\nOdds: not posted yet
- \nBroadcast: Jazz+\, KJZZ-TV\n\nInterest score 14/100\n- Team quality 14/3
- 5 (avg strength 0.46)\n- Competitiveness 0/20 (est. from records\; odds no
+SUMMARY:[NBA] Utah Jazz @ Boston Celtics (16/100)
+DESCRIPTION:Utah Jazz (7-18) at Boston Celtics (16-8)\nOdds: not posted yet
+ \nBroadcast: Jazz+\, KJZZ-TV\n\nInterest score 16/100\n- Team quality 15/3
+ 5 (avg strength 0.47)\n- Competitiveness 1/20 (est. from records\; odds no
  t posted yet)
 LOCATION:TD Garden
 END:VEVENT
@@ -237,7 +211,7 @@ DTSTART:20261219T020000Z
 DTEND:20261219T043000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Colorado Avalanche (49/100)
-DESCRIPTION:Carolina Hurricanes (23-4-3) at Colorado Avalanche (20-8-3)\nOd
+DESCRIPTION:Carolina Hurricanes (24-4-3) at Colorado Avalanche (20-8-3)\nOd
  ds: not posted yet\nBroadcast: Altitude Sports\, CARNHL\, ESPN+\n\nInteres
  t score 49/100\n- Team quality 35/35 (avg strength 0.76)\n- Competitivenes
  s 14/20 (est. from records\; odds not posted yet)
@@ -274,11 +248,11 @@ DTSTAMP:20261220T180000Z
 DTSTART:20261220T180000Z
 DTEND:20261220T203000Z
 SEQUENCE:0
-SUMMARY:[NHL] Philadelphia Flyers @ Boston Bruins (27/100)
-DESCRIPTION:Philadelphia Flyers (10-17-6) at Boston Bruins (18-11-1)\nOdds:
+SUMMARY:[NHL] Philadelphia Flyers @ Boston Bruins (28/100)
+DESCRIPTION:Philadelphia Flyers (11-17-6) at Boston Bruins (18-11-1)\nOdds:
   not posted yet\nBroadcast: ESPN+\, NBC Sports Phil\, NESN\n\nInterest sco
- re 27/100\n- Team quality 18/35 (avg strength 0.51)\n- Competitiveness 9/2
- 0 (est. from records\; odds not posted yet)
+ re 28/100\n- Team quality 19/35 (avg strength 0.51)\n- Competitiveness 10/
+ 20 (est. from records\; odds not posted yet)
 LOCATION:TD Garden
 END:VEVENT
 BEGIN:VEVENT
@@ -301,10 +275,10 @@ DTSTAMP:20261222T030000Z
 DTSTART:20261222T030000Z
 DTEND:20261222T053000Z
 SEQUENCE:0
-SUMMARY:[NHL] Carolina Hurricanes @ Vegas Golden Knights (48/100)
-DESCRIPTION:Carolina Hurricanes (23-4-3) at Vegas Golden Knights (19-8-6)\n
+SUMMARY:[NHL] Carolina Hurricanes @ Vegas Golden Knights (47/100)
+DESCRIPTION:Carolina Hurricanes (24-4-3) at Vegas Golden Knights (19-8-6)\n
  Odds: not posted yet\nBroadcast: CARNHL\, ESPN+\, Scripps Sports\n\nIntere
- st score 48/100\n- Team quality 35/35 (avg strength 0.74)\n- Competitivene
+ st score 47/100\n- Team quality 35/35 (avg strength 0.74)\n- Competitivene
  ss 12/20 (est. from records\; odds not posted yet)
 LOCATION:T-Mobile Arena
 END:VEVENT
@@ -314,11 +288,11 @@ DTSTAMP:20261223T000000Z
 DTSTART:20261223T000000Z
 DTEND:20261223T023000Z
 SEQUENCE:0
-SUMMARY:[NHL] Boston Bruins @ New York Islanders (42/100)
-DESCRIPTION:Boston Bruins (18-11) at New York Islanders (14-11)\nOdds: not 
- posted yet\nBroadcast: TBD\n\nInterest score 42/100\n- Team quality 25/35 
- (avg strength 0.59)\n- Competitiveness 17/20 (est. from records\; odds not
-  posted yet)
+SUMMARY:[NHL] Boston Bruins @ New York Islanders (41/100)
+DESCRIPTION:Boston Bruins (18-11-1) at New York Islanders (14-11-7)\nOdds: 
+ not posted yet\nBroadcast: ESPN+\, MSGSN\, NESN\n\nInterest score 41/100\n
+ - Team quality 25/35 (avg strength 0.58)\n- Competitiveness 17/20 (est. fr
+ om records\; odds not posted yet)
 LOCATION:UBS Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -327,11 +301,11 @@ DTSTAMP:20261223T010000Z
 DTSTART:20261223T010000Z
 DTEND:20261223T033000Z
 SEQUENCE:0
-SUMMARY:[NBA] Detroit Pistons @ Oklahoma City Thunder (35/100)
-DESCRIPTION:Detroit Pistons (15-8) at Oklahoma City Thunder (11-12)\nOdds: 
- not posted yet\nBroadcast: TBD\n\nInterest score 35/100\n- Team quality 23
- /35 (avg strength 0.57)\n- Competitiveness 11/20 (est. from records\; odds
-  not posted yet)
+SUMMARY:[NBA] Detroit Pistons @ Oklahoma City Thunder (37/100)
+DESCRIPTION:Detroit Pistons (15-8) at Oklahoma City Thunder (12-12)\nOdds: 
+ not posted yet\nBroadcast: KSBI\, NBC\, Thunder App\n\nInterest score 37/1
+ 00\n- Team quality 24/35 (avg strength 0.58)\n- Competitiveness 12/20 (est
+ . from records\; odds not posted yet)
 LOCATION:Paycom Center
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +379,7 @@ DTSTART:20261227T000000Z
 DTEND:20261227T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Pittsburgh Penguins @ Carolina Hurricanes (29/100)
-DESCRIPTION:Pittsburgh Penguins (12-18) at Carolina Hurricanes (23-4)\nOdds
+DESCRIPTION:Pittsburgh Penguins (12-18) at Carolina Hurricanes (24-4)\nOdds
  : not posted yet\nBroadcast: TBD\n\nInterest score 29/100\n- Team quality 
  29/35 (avg strength 0.63)\n- Competitiveness 0/20 (est. from records\; odd
  s not posted yet)
@@ -457,7 +431,7 @@ DTSTART:20261229T000000Z
 DTEND:20261229T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Tampa Bay Lightning @ Carolina Hurricanes (44/100)
-DESCRIPTION:Tampa Bay Lightning (17-10) at Carolina Hurricanes (23-4)\nOdds
+DESCRIPTION:Tampa Bay Lightning (17-10) at Carolina Hurricanes (24-4)\nOdds
  : not posted yet\nBroadcast: TBD\n\nInterest score 44/100\n- Team quality 
  35/35 (avg strength 0.74)\n- Competitiveness 9/20 (est. from records\; odd
  s not posted yet)
@@ -496,7 +470,7 @@ DTSTART:20261230T000000Z
 DTEND:20261230T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Pittsburgh Penguins (29/100)
-DESCRIPTION:Carolina Hurricanes (23-4) at Pittsburgh Penguins (12-18)\nOdds
+DESCRIPTION:Carolina Hurricanes (24-4) at Pittsburgh Penguins (12-18)\nOdds
  : not posted yet\nBroadcast: TBD\n\nInterest score 29/100\n- Team quality 
  29/35 (avg strength 0.63)\n- Competitiveness 0/20 (est. from records\; odd
  s not posted yet)
@@ -548,7 +522,7 @@ DTSTART:20261231T190000Z
 DTEND:20261231T213000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Detroit Red Wings (27/100)
-DESCRIPTION:Carolina Hurricanes (23-4) at Detroit Red Wings (10-17)\nOdds: 
+DESCRIPTION:Carolina Hurricanes (24-4) at Detroit Red Wings (10-17)\nOdds: 
  not posted yet\nBroadcast: TBD\n\nInterest score 27/100\n- Team quality 27
  /35 (avg strength 0.61)\n- Competitiveness 0/20 (est. from records\; odds 
  not posted yet)
@@ -598,10 +572,10 @@ DTSTAMP:20270102T023000Z
 DTSTART:20270102T023000Z
 DTEND:20270102T050000Z
 SEQUENCE:0
-SUMMARY:[NBA] Boston Celtics @ Utah Jazz (14/100)
-DESCRIPTION:Boston Celtics (16-8) at Utah Jazz (6-18)\nOdds: not posted yet
- \nBroadcast: TBD\n\nInterest score 14/100\n- Team quality 14/35 (avg stren
- gth 0.46)\n- Competitiveness 0/20 (est. from records\; odds not posted yet
+SUMMARY:[NBA] Boston Celtics @ Utah Jazz (16/100)
+DESCRIPTION:Boston Celtics (16-8) at Utah Jazz (7-18)\nOdds: not posted yet
+ \nBroadcast: TBD\n\nInterest score 16/100\n- Team quality 15/35 (avg stren
+ gth 0.47)\n- Competitiveness 1/20 (est. from records\; odds not posted yet
  )
 LOCATION:Delta Center
 END:VEVENT
@@ -612,9 +586,9 @@ DTSTART:20270103T000000Z
 DTEND:20270103T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Nashville Predators @ Carolina Hurricanes (44/100)
-DESCRIPTION:Nashville Predators (15-9) at Carolina Hurricanes (23-4)\nOdds:
+DESCRIPTION:Nashville Predators (16-9) at Carolina Hurricanes (24-4)\nOdds:
   not posted yet\nBroadcast: TBD\n\nInterest score 44/100\n- Team quality 3
- 5/35 (avg strength 0.74)\n- Competitiveness 9/20 (est. from records\; odds
+ 5/35 (avg strength 0.75)\n- Competitiveness 9/20 (est. from records\; odds
   not posted yet)
 LOCATION:Lenovo Center
 END:VEVENT
@@ -650,11 +624,11 @@ DTSTAMP:20270103T220000Z
 DTSTART:20270103T220000Z
 DTEND:20270104T003000Z
 SEQUENCE:0
-SUMMARY:[NBA] Detroit Pistons @ Denver Nuggets (43/100)
-DESCRIPTION:Detroit Pistons (15-8) at Denver Nuggets (12-9)\nOdds: not post
- ed yet\nBroadcast: TBD\n\nInterest score 43/100\n- Team quality 27/35 (avg
-  strength 0.61)\n- Competitiveness 16/20 (est. from records\; odds not pos
- ted yet)
+SUMMARY:[NBA] Detroit Pistons @ Denver Nuggets (41/100)
+DESCRIPTION:Detroit Pistons (15-8) at Denver Nuggets (12-10)\nOdds: not pos
+ ted yet\nBroadcast: TBD\n\nInterest score 41/100\n- Team quality 26/35 (av
+ g strength 0.60)\n- Competitiveness 15/20 (est. from records\; odds not po
+ sted yet)
 LOCATION:Ball Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -663,10 +637,10 @@ DTSTAMP:20270105T020000Z
 DTSTART:20270105T020000Z
 DTEND:20270105T043000Z
 SEQUENCE:0
-SUMMARY:[NBA] Boston Celtics @ Phoenix Suns (32/100)
-DESCRIPTION:Boston Celtics (16-8) at Phoenix Suns (10-12)\nOdds: not posted
-  yet\nBroadcast: TBD\n\nInterest score 32/100\n- Team quality 23/35 (avg s
- trength 0.56)\n- Competitiveness 9/20 (est. from records\; odds not posted
+SUMMARY:[NBA] Boston Celtics @ Phoenix Suns (30/100)
+DESCRIPTION:Boston Celtics (16-8) at Phoenix Suns (10-13)\nOdds: not posted
+  yet\nBroadcast: TBD\n\nInterest score 30/100\n- Team quality 22/35 (avg s
+ trength 0.55)\n- Competitiveness 8/20 (est. from records\; odds not posted
   yet)
 LOCATION:Mortgage Matchup Center
 END:VEVENT
@@ -688,10 +662,10 @@ DTSTAMP:20270106T000000Z
 DTSTART:20270106T000000Z
 DTEND:20270106T023000Z
 SEQUENCE:0
-SUMMARY:[NHL] St. Louis Blues @ Carolina Hurricanes (43/100)
-DESCRIPTION:St. Louis Blues (17-11) at Carolina Hurricanes (23-4)\nOdds: no
- t posted yet\nBroadcast: TBD\n\nInterest score 43/100\n- Team quality 35/3
- 5 (avg strength 0.73)\n- Competitiveness 8/20 (est. from records\; odds no
+SUMMARY:[NHL] St. Louis Blues @ Carolina Hurricanes (41/100)
+DESCRIPTION:St. Louis Blues (17-12) at Carolina Hurricanes (24-4)\nOdds: no
+ t posted yet\nBroadcast: TBD\n\nInterest score 41/100\n- Team quality 35/3
+ 5 (avg strength 0.72)\n- Competitiveness 6/20 (est. from records\; odds no
  t posted yet)
 LOCATION:Lenovo Center
 END:VEVENT
@@ -714,10 +688,10 @@ DTSTAMP:20270106T030000Z
 DTSTART:20270106T030000Z
 DTEND:20270106T053000Z
 SEQUENCE:0
-SUMMARY:[NBA] Detroit Pistons @ Sacramento Kings (6/100)
-DESCRIPTION:Detroit Pistons (15-8) at Sacramento Kings (2-20)\nOdds: not po
- sted yet\nBroadcast: TBD\n\nInterest score 6/100\n- Team quality 6/35 (avg
-  strength 0.37)\n- Competitiveness 0/20 (est. from records\; odds not post
+SUMMARY:[NBA] Detroit Pistons @ Sacramento Kings (8/100)
+DESCRIPTION:Detroit Pistons (15-8) at Sacramento Kings (3-20)\nOdds: not po
+ sted yet\nBroadcast: TBD\n\nInterest score 8/100\n- Team quality 8/35 (avg
+  strength 0.39)\n- Competitiveness 0/20 (est. from records\; odds not post
  ed yet)
 LOCATION:Golden 1 Center
 END:VEVENT
@@ -741,7 +715,7 @@ DTSTART:20270108T000000Z
 DTEND:20270108T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Pittsburgh Penguins @ Carolina Hurricanes (29/100)
-DESCRIPTION:Pittsburgh Penguins (12-18) at Carolina Hurricanes (23-4)\nOdds
+DESCRIPTION:Pittsburgh Penguins (12-18) at Carolina Hurricanes (24-4)\nOdds
  : not posted yet\nBroadcast: TBD\n\nInterest score 29/100\n- Team quality 
  29/35 (avg strength 0.63)\n- Competitiveness 0/20 (est. from records\; odd
  s not posted yet)
@@ -753,10 +727,10 @@ DTSTAMP:20270108T030000Z
 DTSTART:20270108T030000Z
 DTEND:20270108T053000Z
 SEQUENCE:0
-SUMMARY:[NBA] Detroit Pistons @ Golden State Warriors (41/100)
-DESCRIPTION:Detroit Pistons (15-8) at Golden State Warriors (12-10)\nOdds: 
- not posted yet\nBroadcast: TBD\n\nInterest score 41/100\n- Team quality 26
- /35 (avg strength 0.60)\n- Competitiveness 15/20 (est. from records\; odds
+SUMMARY:[NBA] Detroit Pistons @ Golden State Warriors (43/100)
+DESCRIPTION:Detroit Pistons (15-8) at Golden State Warriors (13-10)\nOdds: 
+ not posted yet\nBroadcast: TBD\n\nInterest score 43/100\n- Team quality 27
+ /35 (avg strength 0.61)\n- Competitiveness 16/20 (est. from records\; odds
   not posted yet)
 LOCATION:Chase Center
 END:VEVENT
@@ -766,10 +740,10 @@ DTSTAMP:20270108T030000Z
 DTSTART:20270108T030000Z
 DTEND:20270108T053000Z
 SEQUENCE:0
-SUMMARY:[NBA] Boston Celtics @ Los Angeles Lakers (61/100 - Rivalry)
-DESCRIPTION:Boston Celtics (16-8) at Los Angeles Lakers (18-5)\nOdds: not p
- osted yet\nBroadcast: TBD\n\nInterest score 61/100 (Rivalry)\n- Team quali
- ty 35/35 (avg strength 0.72)\n- Competitiveness 14/20 (est. from records\;
+SUMMARY:[NBA] Boston Celtics @ Los Angeles Lakers (63/100 - Rivalry)
+DESCRIPTION:Boston Celtics (16-8) at Los Angeles Lakers (18-6)\nOdds: not p
+ osted yet\nBroadcast: TBD\n\nInterest score 63/100 (Rivalry)\n- Team quali
+ ty 35/35 (avg strength 0.71)\n- Competitiveness 16/20 (est. from records\;
   odds not posted yet)\n- +12 rivalry
 LOCATION:crypto.com Arena
 END:VEVENT
@@ -779,10 +753,10 @@ DTSTAMP:20270109T030000Z
 DTSTART:20270109T030000Z
 DTEND:20270109T053000Z
 SEQUENCE:0
-SUMMARY:[NBA] Detroit Pistons @ Los Angeles Lakers (48/100)
-DESCRIPTION:Detroit Pistons (15-8) at Los Angeles Lakers (18-5)\nOdds: not 
- posted yet\nBroadcast: TBD\n\nInterest score 48/100\n- Team quality 35/35 
- (avg strength 0.72)\n- Competitiveness 13/20 (est. from records\; odds not
+SUMMARY:[NBA] Detroit Pistons @ Los Angeles Lakers (50/100)
+DESCRIPTION:Detroit Pistons (15-8) at Los Angeles Lakers (18-6)\nOdds: not 
+ posted yet\nBroadcast: TBD\n\nInterest score 50/100\n- Team quality 35/35 
+ (avg strength 0.70)\n- Competitiveness 15/20 (est. from records\; odds not
   posted yet)
 LOCATION:crypto.com Arena
 END:VEVENT
@@ -793,7 +767,7 @@ DTSTART:20270110T000000Z
 DTEND:20270110T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Buffalo Sabres (35/100)
-DESCRIPTION:Carolina Hurricanes (23-4) at Buffalo Sabres (13-13)\nOdds: not
+DESCRIPTION:Carolina Hurricanes (24-4) at Buffalo Sabres (13-13)\nOdds: not
   posted yet\nBroadcast: TBD\n\nInterest score 35/100\n- Team quality 33/35
   (avg strength 0.68)\n- Competitiveness 2/20 (est. from records\; odds not
   posted yet)
@@ -818,10 +792,10 @@ DTSTAMP:20270110T033000Z
 DTSTART:20270110T033000Z
 DTEND:20270110T060000Z
 SEQUENCE:0
-SUMMARY:[NBA] Boston Celtics @ LA Clippers (13/100)
-DESCRIPTION:Boston Celtics (16-8) at LA Clippers (5-17)\nOdds: not posted y
- et\nBroadcast: TBD\n\nInterest score 13/100\n- Team quality 13/35 (avg str
- ength 0.45)\n- Competitiveness 0/20 (est. from records\; odds not posted y
+SUMMARY:[NBA] Boston Celtics @ LA Clippers (12/100)
+DESCRIPTION:Boston Celtics (16-8) at LA Clippers (5-18)\nOdds: not posted y
+ et\nBroadcast: TBD\n\nInterest score 12/100\n- Team quality 12/35 (avg str
+ ength 0.44)\n- Competitiveness 0/20 (est. from records\; odds not posted y
  et)
 LOCATION:Intuit Dome
 END:VEVENT
@@ -831,10 +805,10 @@ DTSTAMP:20270110T230000Z
 DTSTART:20270110T230000Z
 DTEND:20270111T013000Z
 SEQUENCE:0
-SUMMARY:[NBA] Utah Jazz @ Detroit Pistons (13/100)
-DESCRIPTION:Utah Jazz (6-18) at Detroit Pistons (15-8)\nOdds: not posted ye
- t\nBroadcast: TBD\n\nInterest score 13/100\n- Team quality 13/35 (avg stre
- ngth 0.45)\n- Competitiveness 0/20 (est. from records\; odds not posted ye
+SUMMARY:[NBA] Utah Jazz @ Detroit Pistons (16/100)
+DESCRIPTION:Utah Jazz (7-18) at Detroit Pistons (15-8)\nOdds: not posted ye
+ t\nBroadcast: TBD\n\nInterest score 16/100\n- Team quality 15/35 (avg stre
+ ngth 0.47)\n- Competitiveness 1/20 (est. from records\; odds not posted ye
  t)
 LOCATION:Little Caesars Arena
 END:VEVENT
@@ -845,9 +819,9 @@ DTSTART:20270112T003000Z
 DTEND:20270112T030000Z
 SEQUENCE:0
 SUMMARY:[NBA] Houston Rockets @ Boston Celtics (49/100)
-DESCRIPTION:Houston Rockets (18-5) at Boston Celtics (16-8)\nOdds: not post
+DESCRIPTION:Houston Rockets (19-5) at Boston Celtics (16-8)\nOdds: not post
  ed yet\nBroadcast: TBD\n\nInterest score 49/100\n- Team quality 35/35 (avg
-  strength 0.72)\n- Competitiveness 14/20 (est. from records\; odds not pos
+  strength 0.73)\n- Competitiveness 14/20 (est. from records\; odds not pos
  ted yet)
 LOCATION:TD Garden
 END:VEVENT
@@ -859,7 +833,7 @@ DTEND:20270113T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Boston Bruins (58/100 - Tracked vs Trac
  ked)
-DESCRIPTION:Carolina Hurricanes (23-4) at Boston Bruins (18-11)\nOdds: not 
+DESCRIPTION:Carolina Hurricanes (24-4) at Boston Bruins (18-11)\nOdds: not 
  posted yet\nBroadcast: TBD\n\nInterest score 58/100 (Tracked vs Tracked)\n
  - Team quality 35/35 (avg strength 0.74)\n- Competitiveness 8/20 (est. fro
  m records\; odds not posted yet)\n- +15 tracked vs tracked
@@ -923,10 +897,10 @@ DTSTAMP:20270115T000000Z
 DTSTART:20270115T000000Z
 DTEND:20270115T023000Z
 SEQUENCE:0
-SUMMARY:[NHL] Carolina Hurricanes @ Washington Capitals (51/100 - Rivalry)
-DESCRIPTION:Carolina Hurricanes (23-4) at Washington Capitals (15-13)\nOdds
- : not posted yet\nBroadcast: TBD\n\nInterest score 51/100 (Rivalry)\n- Tea
- m quality 34/35 (avg strength 0.69)\n- Competitiveness 4/20 (est. from rec
+SUMMARY:[NHL] Carolina Hurricanes @ Washington Capitals (52/100 - Rivalry)
+DESCRIPTION:Carolina Hurricanes (24-4) at Washington Capitals (16-13)\nOdds
+ : not posted yet\nBroadcast: TBD\n\nInterest score 52/100 (Rivalry)\n- Tea
+ m quality 35/35 (avg strength 0.70)\n- Competitiveness 5/20 (est. from rec
  ords\; odds not posted yet)\n- +12 rivalry
 LOCATION:Capital One Arena
 END:VEVENT
@@ -936,10 +910,10 @@ DTSTAMP:20270116T000000Z
 DTSTART:20270116T000000Z
 DTEND:20270116T023000Z
 SEQUENCE:0
-SUMMARY:[NHL] Philadelphia Flyers @ Carolina Hurricanes (27/100)
-DESCRIPTION:Philadelphia Flyers (10-17) at Carolina Hurricanes (23-4)\nOdds
- : not posted yet\nBroadcast: TBD\n\nInterest score 27/100\n- Team quality 
- 27/35 (avg strength 0.61)\n- Competitiveness 0/20 (est. from records\; odd
+SUMMARY:[NHL] Philadelphia Flyers @ Carolina Hurricanes (28/100)
+DESCRIPTION:Philadelphia Flyers (11-17) at Carolina Hurricanes (24-4)\nOdds
+ : not posted yet\nBroadcast: TBD\n\nInterest score 28/100\n- Team quality 
+ 28/35 (avg strength 0.62)\n- Competitiveness 0/20 (est. from records\; odd
  s not posted yet)
 LOCATION:Lenovo Center
 END:VEVENT
@@ -961,10 +935,10 @@ DTSTAMP:20270116T170000Z
 DTSTART:20270116T170000Z
 DTEND:20270116T193000Z
 SEQUENCE:0
-SUMMARY:[NHL] Boston Bruins @ New York Rangers (38/100)
-DESCRIPTION:Boston Bruins (18-11) at New York Rangers (15-14)\nOdds: not po
- sted yet\nBroadcast: TBD\n\nInterest score 38/100\n- Team quality 24/35 (a
- vg strength 0.57)\n- Competitiveness 15/20 (est. from records\; odds not p
+SUMMARY:[NHL] Boston Bruins @ New York Rangers (40/100)
+DESCRIPTION:Boston Bruins (18-11) at New York Rangers (16-14)\nOdds: not po
+ sted yet\nBroadcast: TBD\n\nInterest score 40/100\n- Team quality 24/35 (a
+ vg strength 0.58)\n- Competitiveness 16/20 (est. from records\; odds not p
  osted yet)
 LOCATION:Madison Square Garden
 END:VEVENT
@@ -988,7 +962,7 @@ DTSTART:20270117T013000Z
 DTEND:20270117T040000Z
 SEQUENCE:0
 SUMMARY:[NBA] Detroit Pistons @ Houston Rockets (48/100)
-DESCRIPTION:Detroit Pistons (15-8) at Houston Rockets (18-5)\nOdds: not pos
+DESCRIPTION:Detroit Pistons (15-8) at Houston Rockets (19-5)\nOdds: not pos
  ted yet\nBroadcast: TBD\n\nInterest score 48/100\n- Team quality 35/35 (av
  g strength 0.72)\n- Competitiveness 13/20 (est. from records\; odds not po
  sted yet)
@@ -1000,10 +974,10 @@ DTSTAMP:20270117T230000Z
 DTSTART:20270117T230000Z
 DTEND:20270118T013000Z
 SEQUENCE:0
-SUMMARY:[NHL] Vegas Golden Knights @ Carolina Hurricanes (48/100)
-DESCRIPTION:Vegas Golden Knights (19-8) at Carolina Hurricanes (23-4)\nOdds
- : not posted yet\nBroadcast: TBD\n\nInterest score 48/100\n- Team quality 
- 35/35 (avg strength 0.78)\n- Competitiveness 13/20 (est. from records\; od
+SUMMARY:[NHL] Vegas Golden Knights @ Carolina Hurricanes (47/100)
+DESCRIPTION:Vegas Golden Knights (19-8) at Carolina Hurricanes (24-4)\nOdds
+ : not posted yet\nBroadcast: TBD\n\nInterest score 47/100\n- Team quality 
+ 35/35 (avg strength 0.78)\n- Competitiveness 12/20 (est. from records\; od
  ds not posted yet)
 LOCATION:Lenovo Center
 END:VEVENT
@@ -1079,9 +1053,9 @@ DTSTART:20270122T000000Z
 DTEND:20270122T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Florida Panthers (45/100)
-DESCRIPTION:Carolina Hurricanes (23-4) at Florida Panthers (19-10)\nOdds: n
+DESCRIPTION:Carolina Hurricanes (24-4) at Florida Panthers (19-10)\nOdds: n
  ot posted yet\nBroadcast: TBD\n\nInterest score 45/100\n- Team quality 35/
- 35 (avg strength 0.75)\n- Competitiveness 10/20 (est. from records\; odds 
+ 35 (avg strength 0.76)\n- Competitiveness 10/20 (est. from records\; odds 
  not posted yet)
 LOCATION:Amerant Bank Arena
 END:VEVENT
@@ -1144,9 +1118,9 @@ DTSTART:20270124T000000Z
 DTEND:20270124T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Anaheim Ducks @ Carolina Hurricanes (34/100)
-DESCRIPTION:Anaheim Ducks (15-16) at Carolina Hurricanes (23-4)\nOdds: not 
+DESCRIPTION:Anaheim Ducks (15-16) at Carolina Hurricanes (24-4)\nOdds: not 
  posted yet\nBroadcast: TBD\n\nInterest score 34/100\n- Team quality 32/35 
- (avg strength 0.67)\n- Competitiveness 2/20 (est. from records\; odds not 
+ (avg strength 0.67)\n- Competitiveness 1/20 (est. from records\; odds not 
  posted yet)
 LOCATION:Lenovo Center
 END:VEVENT
@@ -1156,9 +1130,9 @@ DTSTAMP:20270124T020000Z
 DTSTART:20270124T020000Z
 DTEND:20270124T043000Z
 SEQUENCE:0
-SUMMARY:[NHL] Boston Bruins @ Utah Mammoth (42/100)
-DESCRIPTION:Boston Bruins (18-11) at Utah Mammoth (16-13)\nOdds: not posted
-  yet\nBroadcast: TBD\n\nInterest score 42/100\n- Team quality 25/35 (avg s
+SUMMARY:[NHL] Boston Bruins @ Utah Mammoth (43/100)
+DESCRIPTION:Boston Bruins (18-11) at Utah Mammoth (17-13)\nOdds: not posted
+  yet\nBroadcast: TBD\n\nInterest score 43/100\n- Team quality 26/35 (avg s
  trength 0.59)\n- Competitiveness 17/20 (est. from records\; odds not poste
  d yet)
 LOCATION:Delta Center
@@ -1182,9 +1156,9 @@ DTSTART:20270124T230000Z
 DTEND:20270125T013000Z
 SEQUENCE:0
 SUMMARY:[NBA] Minnesota Timberwolves @ Detroit Pistons (50/100)
-DESCRIPTION:Minnesota Timberwolves (18-6) at Detroit Pistons (15-8)\nOdds: 
- not posted yet\nBroadcast: TBD\n\nInterest score 50/100\n- Team quality 35
- /35 (avg strength 0.70)\n- Competitiveness 15/20 (est. from records\; odds
+DESCRIPTION:Minnesota Timberwolves (18-7) at Detroit Pistons (15-8)\nOdds: 
+ not posted yet\nBroadcast: TBD\n\nInterest score 50/100\n- Team quality 34
+ /35 (avg strength 0.69)\n- Competitiveness 17/20 (est. from records\; odds
   not posted yet)
 LOCATION:Little Caesars Arena
 END:VEVENT
@@ -1208,7 +1182,7 @@ DTSTART:20270126T003000Z
 DTEND:20270126T030000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Ottawa Senators (48/100)
-DESCRIPTION:Carolina Hurricanes (23-4) at Ottawa Senators (22-9)\nOdds: not
+DESCRIPTION:Carolina Hurricanes (24-4) at Ottawa Senators (22-9)\nOdds: not
   posted yet\nBroadcast: TBD\n\nInterest score 48/100\n- Team quality 35/35
   (avg strength 0.78)\n- Competitiveness 13/20 (est. from records\; odds no
  t posted yet)
@@ -1247,9 +1221,9 @@ DTSTART:20270127T000000Z
 DTEND:20270127T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Carolina Hurricanes @ Montreal Canadiens (40/100)
-DESCRIPTION:Carolina Hurricanes (23-4) at Montreal Canadiens (15-12)\nOdds:
+DESCRIPTION:Carolina Hurricanes (24-4) at Montreal Canadiens (15-12)\nOdds:
   not posted yet\nBroadcast: TBD\n\nInterest score 40/100\n- Team quality 3
- 5/35 (avg strength 0.70)\n- Competitiveness 5/20 (est. from records\; odds
+ 5/35 (avg strength 0.71)\n- Competitiveness 5/20 (est. from records\; odds
   not posted yet)
 LOCATION:Bell Centre
 END:VEVENT
@@ -1272,10 +1246,10 @@ DTSTAMP:20270128T003000Z
 DTSTART:20270128T003000Z
 DTEND:20270128T030000Z
 SEQUENCE:0
-SUMMARY:[NBA] LA Clippers @ Boston Celtics (13/100)
-DESCRIPTION:LA Clippers (5-17) at Boston Celtics (16-8)\nOdds: not posted y
- et\nBroadcast: TBD\n\nInterest score 13/100\n- Team quality 13/35 (avg str
- ength 0.45)\n- Competitiveness 0/20 (est. from records\; odds not posted y
+SUMMARY:[NBA] LA Clippers @ Boston Celtics (12/100)
+DESCRIPTION:LA Clippers (5-18) at Boston Celtics (16-8)\nOdds: not posted y
+ et\nBroadcast: TBD\n\nInterest score 12/100\n- Team quality 12/35 (avg str
+ ength 0.44)\n- Competitiveness 0/20 (est. from records\; odds not posted y
  et)
 LOCATION:TD Garden
 END:VEVENT
@@ -1286,7 +1260,7 @@ DTSTART:20270128T233000Z
 DTEND:20270129T020000Z
 SEQUENCE:0
 SUMMARY:[NHL] New York Islanders @ Carolina Hurricanes (40/100)
-DESCRIPTION:New York Islanders (14-11) at Carolina Hurricanes (23-4)\nOdds:
+DESCRIPTION:New York Islanders (14-11) at Carolina Hurricanes (24-4)\nOdds:
   not posted yet\nBroadcast: TBD\n\nInterest score 40/100\n- Team quality 3
  5/35 (avg strength 0.71)\n- Competitiveness 5/20 (est. from records\; odds
   not posted yet)
@@ -1311,10 +1285,10 @@ DTSTAMP:20270130T003000Z
 DTSTART:20270130T003000Z
 DTEND:20270130T030000Z
 SEQUENCE:0
-SUMMARY:[NBA] Phoenix Suns @ Boston Celtics (32/100)
-DESCRIPTION:Phoenix Suns (10-12) at Boston Celtics (16-8)\nOdds: not posted
-  yet\nBroadcast: TBD\n\nInterest score 32/100\n- Team quality 23/35 (avg s
- trength 0.56)\n- Competitiveness 9/20 (est. from records\; odds not posted
+SUMMARY:[NBA] Phoenix Suns @ Boston Celtics (30/100)
+DESCRIPTION:Phoenix Suns (10-13) at Boston Celtics (16-8)\nOdds: not posted
+  yet\nBroadcast: TBD\n\nInterest score 30/100\n- Team quality 22/35 (avg s
+ trength 0.55)\n- Competitiveness 8/20 (est. from records\; odds not posted
   yet)
 LOCATION:TD Garden
 END:VEVENT
@@ -1364,7 +1338,7 @@ DTSTART:20270131T000000Z
 DTEND:20270131T023000Z
 SEQUENCE:0
 SUMMARY:[NHL] Los Angeles Kings @ Carolina Hurricanes (35/100)
-DESCRIPTION:Los Angeles Kings (13-13) at Carolina Hurricanes (23-4)\nOdds: 
+DESCRIPTION:Los Angeles Kings (13-13) at Carolina Hurricanes (24-4)\nOdds: 
  not posted yet\nBroadcast: TBD\n\nInterest score 35/100\n- Team quality 33
  /35 (avg strength 0.68)\n- Competitiveness 2/20 (est. from records\; odds 
  not posted yet)
@@ -1376,10 +1350,10 @@ DTSTAMP:20270131T200000Z
 DTSTART:20270131T200000Z
 DTEND:20270131T223000Z
 SEQUENCE:0
-SUMMARY:[NBA] Sacramento Kings @ Detroit Pistons (6/100)
-DESCRIPTION:Sacramento Kings (2-20) at Detroit Pistons (15-8)\nOdds: not po
- sted yet\nBroadcast: TBD\n\nInterest score 6/100\n- Team quality 6/35 (avg
-  strength 0.37)\n- Competitiveness 0/20 (est. from records\; odds not post
+SUMMARY:[NBA] Sacramento Kings @ Detroit Pistons (8/100)
+DESCRIPTION:Sacramento Kings (3-20) at Detroit Pistons (15-8)\nOdds: not po
+ sted yet\nBroadcast: TBD\n\nInterest score 8/100\n- Team quality 8/35 (avg
+  strength 0.39)\n- Competitiveness 0/20 (est. from records\; odds not post
  ed yet)
 LOCATION:Little Caesars Arena
 END:VEVENT
@@ -1415,10 +1389,10 @@ DTSTAMP:20270203T010000Z
 DTSTART:20270203T010000Z
 DTEND:20270203T033000Z
 SEQUENCE:0
-SUMMARY:[NBA] Los Angeles Lakers @ Boston Celtics (61/100 - Rivalry)
-DESCRIPTION:Los Angeles Lakers (18-5) at Boston Celtics (16-8)\nOdds: not p
- osted yet\nBroadcast: TBD\n\nInterest score 61/100 (Rivalry)\n- Team quali
- ty 35/35 (avg strength 0.72)\n- Competitiveness 14/20 (est. from records\;
+SUMMARY:[NBA] Los Angeles Lakers @ Boston Celtics (63/100 - Rivalry)
+DESCRIPTION:Los Angeles Lakers (18-6) at Boston Celtics (16-8)\nOdds: not p
+ osted yet\nBroadcast: TBD\n\nInterest score 63/100 (Rivalry)\n- Team quali
+ ty 35/35 (avg strength 0.71)\n- Competitiveness 16/20 (est. from records\;
   odds not posted yet)\n- +12 rivalry
 LOCATION:TD Garden
 END:VEVENT
@@ -1493,10 +1467,10 @@ DTSTAMP:20270207T200000Z
 DTSTART:20270207T200000Z
 DTEND:20270207T223000Z
 SEQUENCE:0
-SUMMARY:[NBA] Golden State Warriors @ Detroit Pistons (41/100)
-DESCRIPTION:Golden State Warriors (12-10) at Detroit Pistons (15-8)\nOdds: 
- not posted yet\nBroadcast: TBD\n\nInterest score 41/100\n- Team quality 26
- /35 (avg strength 0.60)\n- Competitiveness 15/20 (est. from records\; odds
+SUMMARY:[NBA] Golden State Warriors @ Detroit Pistons (43/100)
+DESCRIPTION:Golden State Warriors (13-10) at Detroit Pistons (15-8)\nOdds: 
+ not posted yet\nBroadcast: TBD\n\nInterest score 43/100\n- Team quality 27
+ /35 (avg strength 0.61)\n- Competitiveness 16/20 (est. from records\; odds
   not posted yet)
 LOCATION:Little Caesars Arena
 END:VEVENT
@@ -1512,5 +1486,44 @@ DESCRIPTION:Boston Celtics (16-8) at Philadelphia 76ers (18-7)\nOdds: not p
  ty 34/35 (avg strength 0.69)\n- Competitiveness 17/20 (est. from records\;
   odds not posted yet)\n- +12 rivalry
 LOCATION:Xfinity Mobile Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910529@sports.houissa.com
+DTSTAMP:20270210T003000Z
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SEQUENCE:0
+SUMMARY:[NBA] Denver Nuggets @ Boston Celtics (41/100)
+DESCRIPTION:Denver Nuggets (12-10) at Boston Celtics (16-8)\nOdds: not post
+ ed yet\nBroadcast: TBD\n\nInterest score 41/100\n- Team quality 27/35 (avg
+  strength 0.61)\n- Competitiveness 14/20 (est. from records\; odds not pos
+ ted yet)
+LOCATION:TD Garden
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-401893290@sports.houissa.com
+DTSTAMP:20270210T003000Z
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SEQUENCE:0
+SUMMARY:[NHL] Colorado Avalanche @ Carolina Hurricanes (48/100)
+DESCRIPTION:Colorado Avalanche (20-8) at Carolina Hurricanes (24-4)\nOdds: 
+ not posted yet\nBroadcast: TBD\n\nInterest score 48/100\n- Team quality 35
+ /35 (avg strength 0.79)\n- Competitiveness 13/20 (est. from records\; odds
+  not posted yet)
+LOCATION:Lenovo Center
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910537@sports.houissa.com
+DTSTAMP:20270210T033000Z
+DTSTART:20270210T033000Z
+DTEND:20270210T060000Z
+SEQUENCE:0
+SUMMARY:[NBA] Detroit Pistons @ LA Clippers (12/100)
+DESCRIPTION:Detroit Pistons (15-8) at LA Clippers (5-18)\nOdds: not posted 
+ yet\nBroadcast: TBD\n\nInterest score 12/100\n- Team quality 12/35 (avg st
+ rength 0.43)\n- Competitiveness 0/20 (est. from records\; odds not posted 
+ yet)
+LOCATION:Intuit Dome
 END:VEVENT
 END:VCALENDAR
